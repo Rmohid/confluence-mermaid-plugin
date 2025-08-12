@@ -1,0 +1,36 @@
+{
+  "name": "confluence-mermaid-plugin",
+  "version": "1.0.0",
+  "description": "Mermaid.js diagram renderer for Confluence using Atlassian Forge",
+  "main": "src/index.js",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "lint": "eslint src/**/*",
+    "format": "prettier --write src/**/*",
+    "build": "forge build",
+    "deploy": "forge deploy",
+    "install-local": "forge install",
+    "tunnel": "forge tunnel"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "prettier": "^3.0.0"
+  },
+  "dependencies": {
+    "@forge/api": "^3.9.1",
+    "@forge/bridge": "5.2.0",
+    "@forge/react": "11.2.6",
+    "@forge/resolver": "1.6.16",
+    "react": "^18.2.0"
+  },
+  "keywords": [
+    "confluence",
+    "mermaid",
+    "diagrams",
+    "atlassian",
+    "forge"
+  ],
+  "author": "Your Name"
+}
